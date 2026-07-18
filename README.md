@@ -21,7 +21,7 @@
 
 ###  About Me
 
--  I'm currently building **DigitalSewa** - an AI-powered civic issue reporting platform for Nepal, using the MERN stack with Google Gemini AI integration
+-  I'm currently building **NepalSewa** - an AI-powered civic issue reporting platform for Nepal, using the MERN stack with Google Gemini AI integration
 -  I'm continuously strengthening my **computer science fundamentals** while shipping real, production-quality projects
 -  I believe in learning by building - one disciplined phase at a time
 -  Reach me through my [portfolio](https://unishratnasthapit.com.np/) or [Instagram](https://www.instagram.com/unish_4_sthapit/)
